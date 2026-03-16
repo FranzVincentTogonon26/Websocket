@@ -56,7 +56,7 @@ function App() {
 
 
   return (
-   <div className="flex flex-col justify-center max-w-7xl items-center h-screen text-center text-2xl">
+   <div className="flex flex-col justify-center max-w-7xl items-center h-screen text-center">
       <h2 className="text-5xl pb-15 font-bold">Websocket Broadcast Console</h2>
       <div className="space-y-6 max-w-2xl w-full px-10">
         <div
