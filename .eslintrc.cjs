@@ -14,7 +14,7 @@ module.exports = {
     }
   },
 
-  plugins: ["react", "react-hooks"],
+  plugins: ["react"],
 
   extends: [
     "eslint:recommended",

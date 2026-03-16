@@ -13,9 +13,9 @@
   "license": "ISC",
   "type": "module",
   "lint-staged": {
-    "packages/frontend/src/**/*.{js,jsx,ts,tsx}": ["prettier --write", "eslint --fix"],
-    "packages/frontend/src/**/*.css": ["prettier --write"],
-    "packages/backend/src/**/*.js": ["prettier --write", "eslint --fix"],
+    "frontend/src/**/*.{js,jsx,ts,tsx}": ["prettier --write", "eslint --fix"],
+    "frontend/src/**/*.css": ["prettier --write"],
+    "backend/src/**/*.js": ["prettier --write", "eslint --fix"],
     "*.{json,md}": ["prettier --write"]
   },
   "workspaces": [
